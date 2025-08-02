@@ -1,0 +1,211 @@
+[{
+        "id": 1,
+        "question": "What is the value of (25 × 4) ÷ 5?",
+        "choices": ["20", "25", "30", "15"],
+        "correctAnswer": "20",
+        "topic": "Quants"
+    },
+    {
+        "id": 2,
+        "question": "A train travels 60 km in 1.5 hours. What is its average speed?",
+        "choices": ["30 km/h", "40 km/h", "45 km/h", "50 km/h"],
+        "correctAnswer": "40 km/h",
+        "topic": "Quants"
+    },
+    {
+        "id": 3,
+        "question": "What is the square root of 144?",
+        "choices": ["12", "14", "16", "10"],
+        "correctAnswer": "12",
+        "topic": "Quants"
+    },
+    {
+        "id": 4,
+        "question": "If 5x = 20, what is the value of x?",
+        "choices": ["2", "4", "5", "6"],
+        "correctAnswer": "4",
+        "topic": "Quants"
+    },
+    {
+        "id": 5,
+        "question": "Simplify: 3 + 6 × (5 + 4) ÷ 3 - 7",
+        "choices": ["14", "13", "12", "11"],
+        "correctAnswer": "14",
+        "topic": "Quants"
+    },
+    {
+        "id": 6,
+        "question": "What is 30% of 200?",
+        "choices": ["60", "50", "70", "80"],
+        "correctAnswer": "60",
+        "topic": "Quants"
+    },
+    {
+        "id": 7,
+        "question": "If the cost of 5 pens is ₹50, what is the cost of 1 pen?",
+        "choices": ["₹5", "₹8", "₹10", "₹12"],
+        "correctAnswer": "₹10",
+        "topic": "Quants"
+    },
+    {
+        "id": 8,
+        "question": "What is 1/2 of 3/4?",
+        "choices": ["1/4", "3/8", "1/2", "2/3"],
+        "correctAnswer": "3/8",
+        "topic": "Quants"
+    },
+    {
+        "id": 9,
+        "question": "If 12 workers finish a job in 6 days, how many days will 6 workers take?",
+        "choices": ["3", "6", "12", "9"],
+        "correctAnswer": "12",
+        "topic": "Quants"
+    },
+    {
+        "id": 10,
+        "question": "What is the next number in the series: 2, 4, 8, 16, ?",
+        "choices": ["18", "24", "32", "30"],
+        "correctAnswer": "32",
+        "topic": "Quants"
+    },
+    {
+        "id": 11,
+        "question": "Choose the correct synonym for 'benevolent':",
+        "choices": ["Cruel", "Kind", "Lazy", "Angry"],
+        "correctAnswer": "Kind",
+        "topic": "English"
+    },
+    {
+        "id": 12,
+        "question": "Choose the antonym of 'frequent':",
+        "choices": ["Rare", "Often", "Regular", "Normal"],
+        "correctAnswer": "Rare",
+        "topic": "English"
+    },
+    {
+        "id": 13,
+        "question": "Identify the correctly spelled word:",
+        "choices": ["Recieve", "Receive", "Receeve", "Reiceve"],
+        "correctAnswer": "Receive",
+        "topic": "English"
+    },
+    {
+        "id": 14,
+        "question": "Choose the correct article: He bought ___ umbrella.",
+        "choices": ["a", "an", "the", "no article"],
+        "correctAnswer": "an",
+        "topic": "English"
+    },
+    {
+        "id": 15,
+        "question": "Fill in the blank: She has been working here ___ 2015.",
+        "choices": ["for", "from", "since", "at"],
+        "correctAnswer": "since",
+        "topic": "English"
+    },
+    {
+        "id": 16,
+        "question": "Choose the correct tense: By next year, I ___ my degree.",
+        "choices": ["complete", "completed", "will have completed", "have completed"],
+        "correctAnswer": "will have completed",
+        "topic": "English"
+    },
+    {
+        "id": 17,
+        "question": "What is the plural of 'child'?",
+        "choices": ["Childs", "Children", "Childes", "Childrens"],
+        "correctAnswer": "Children",
+        "topic": "English"
+    },
+    {
+        "id": 18,
+        "question": "Find the error: He don't like chocolate.",
+        "choices": ["He", "don't", "like", "chocolate"],
+        "correctAnswer": "don't",
+        "topic": "English"
+    },
+    {
+        "id": 19,
+        "question": "Choose the correct passive voice: They are painting the wall.",
+        "choices": ["The wall is painted.", "The wall is being painted.", "The wall was painted.", "The wall painted."],
+        "correctAnswer": "The wall is being painted.",
+        "topic": "English"
+    },
+    {
+        "id": 20,
+        "question": "Choose the word that best fits: The weather was so ___ that we went for a picnic.",
+        "choices": ["bad", "ugly", "pleasant", "dark"],
+        "correctAnswer": "pleasant",
+        "topic": "English"
+    },
+    {
+        "id": 21,
+        "question": "Find the odd one out: 2, 4, 6, 9, 10",
+        "choices": ["2", "4", "6", "9"],
+        "correctAnswer": "9",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 22,
+        "question": "If DOG is coded as 4157, what is the code for GOD?",
+        "choices": ["7415", "7541", "4157", "1574"],
+        "correctAnswer": "7541",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 23,
+        "question": "Which word cannot be formed from 'INTERNATIONAL'?",
+        "choices": ["TRAIN", "NATION", "TAILOR", "LATER"],
+        "correctAnswer": "TAILOR",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 24,
+        "question": "What comes next: ACE, BDF, ___",
+        "choices": ["CEG", "CDF", "BEF", "ADG"],
+        "correctAnswer": "CEG",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 25,
+        "question": "If 1 = 5, 2 = 10, 3 = 15, then 4 = ?",
+        "choices": ["15", "20", "10", "25"],
+        "correctAnswer": "20",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 26,
+        "question": "Which number is missing: 3, 6, 9, ?, 15",
+        "choices": ["10", "12", "11", "13"],
+        "correctAnswer": "12",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 27,
+        "question": "If MONDAY is coded as 123456, then what is the code for DAMON?",
+        "choices": ["65421", "45123", "64321", "45321"],
+        "correctAnswer": "45321",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 28,
+        "question": "How many triangles are there in a square divided by both diagonals?",
+        "choices": ["2", "4", "6", "8"],
+        "correctAnswer": "4",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 29,
+        "question": "Complete the analogy: Book is to Reading as Fork is to ___",
+        "choices": ["Drawing", "Stirring", "Eating", "Writing"],
+        "correctAnswer": "Eating",
+        "topic": "Reasoning"
+    },
+    {
+        "id": 30,
+        "question": "Which direction is opposite to Southwest?",
+        "choices": ["Northeast", "Northwest", "Southeast", "East"],
+        "correctAnswer": "Northeast",
+        "topic": "Reasoning"
+    }
+]
